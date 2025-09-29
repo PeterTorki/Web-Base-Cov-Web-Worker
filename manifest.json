@@ -1,0 +1,15 @@
+{
+  "name": "avengers pwa example",
+  "short_name": "avengers pwa example",
+  "start_url": ".",
+  "background_color": "#0A1F44",
+  "theme_color": "#0A1F44",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
